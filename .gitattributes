@@ -1,0 +1,3 @@
+# The crates' .inc files are Rust pulled in with include!(); Linguist
+# reads .inc as C++ and labeled the repository C++.
+*.inc linguist-language=Rust
